@@ -1,0 +1,1085 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtue Ethics | Philosophy Guide</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+    --navy: #101b2d;
+    --navy-light: #192940;
+    --gold: #d6ad60;
+    --cream: #f7f5ef;
+    --white: #ffffff;
+    --text: #263247;
+    --muted: #788397;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    width: 260px;
+    height: 100vh;
+    background: var(--navy);
+    color: white;
+    padding: 30px 20px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--gold);
+    margin-bottom: 5px;
+}
+
+.logo-sub {
+    color: #a9b4c5;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.nav-title {
+    font-size: 10px;
+    color: #8290a4;
+    letter-spacing: 2px;
+    margin: 25px 0 12px;
+}
+
+.sidebar a {
+    display: block;
+    color: #c6cfdb;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #263b54;
+    color: var(--gold);
+    border-left: 3px solid var(--gold);
+}
+
+.sidebar-footer {
+    margin-top: 40px;
+    border-top: 1px solid #344155;
+    padding-top: 20px;
+    font-size: 11px;
+    color: #8997a9;
+}
+
+/* MAIN */
+
+.main {
+    margin-left: 260px;
+    padding: 35px 6%;
+    max-width: 1500px;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #101b2d, #263d59);
+    color: white;
+    padding: 75px 55px;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 45px;
+}
+
+.hero::after {
+    content: "Φ";
+    position: absolute;
+    right: 50px;
+    top: 10px;
+    font-family: serif;
+    font-size: 250px;
+    color: rgba(214,173,96,.10);
+}
+
+.hero-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #d2d9e2;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.hero-tag {
+    display: inline-block;
+    margin-top: 25px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* SECTIONS */
+
+section {
+    margin-bottom: 65px;
+    scroll-margin-top: 30px;
+}
+
+.section-number {
+    color: #b58b43;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+p {
+    line-height: 1.85;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.highlight {
+    background: #fff;
+    border-left: 4px solid var(--gold);
+    padding: 22px;
+    margin: 25px 0;
+    border-radius: 5px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.04);
+}
+
+.highlight strong {
+    color: #a77c34;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    border: 1px solid #ece9e0;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.07);
+}
+
+.card .icon {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* TABLES */
+
+.table-container {
+    overflow-x: auto;
+    margin: 25px 0;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e9e5dc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th {
+    background: var(--navy);
+    color: white;
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+}
+
+td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+td:nth-child(2) {
+    color: #a77c34;
+    font-weight: bold;
+}
+
+/* EXAMPLES */
+
+.example-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+}
+
+.example {
+    background: white;
+    padding: 17px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    font-size: 13px;
+}
+
+.example strong {
+    display: block;
+    color: #a77c34;
+    margin-bottom: 6px;
+}
+
+/* MEMORY BOX */
+
+.memory {
+    background: var(--navy);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.memory h2 {
+    color: var(--gold);
+}
+
+.memory p {
+    color: #d0d7e0;
+}
+
+.memory-words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.memory-words span {
+    background: #2b4059;
+    border: 1px solid #53647a;
+    padding: 10px 15px;
+    color: var(--gold);
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #ddd8cd;
+    padding: 25px 0;
+    text-align: center;
+    color: #9299a5;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+.menu-btn {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1100;
+    background: var(--navy);
+    color: var(--gold);
+    border: none;
+    padding: 12px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media(max-width: 850px) {
+    .sidebar {
+        transform: translateX(-100%);
+        transition: .3s;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 80px 20px 30px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        padding: 45px 25px;
+    }
+
+    .hero::after {
+        right: 10px;
+        font-size: 150px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<button class="menu-btn" onclick="toggleMenu()">☰ MENU</button>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar" id="sidebar">
+
+    <div class="logo">VIRTUE ETHICS</div>
+    <div class="logo-sub">PHILOSOPHY GUIDE</div>
+
+    <div class="nav-title">MAIN CONTENT</div>
+
+    <a href="#intro" class="active">01. Introduction</a>
+    <a href="#aristotle">02. Aristotle & Eudaimonia</a>
+    <a href="#golden">03. Golden Mean</a>
+    <a href="#wisdom">04. Practical Wisdom</a>
+    <a href="#virtues">05. Intellectual & Moral Virtues</a>
+    <a href="#traditions">06. Other Virtue Traditions</a>
+    <a href="#examples">07. Examples & Applications</a>
+    <a href="#strengths">08. Strengths & Limitations</a>
+    <a href="#memory">09. Exam Memory</a>
+
+    <div class="sidebar-footer">
+        PHILOSOPHY AND ETHICS<br>
+        Learning to Become a Good Person
+    </div>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<main class="main">
+
+    <!-- HERO -->
+
+    <div class="hero">
+        <div class="hero-label">PHILOSOPHY • ETHICS • MORAL CHARACTER</div>
+
+        <h1>Virtue Ethics</h1>
+
+        <p>
+            Understanding morality through character, good habits,
+            practical wisdom, and the development of a meaningful life.
+        </p>
+
+        <div class="hero-tag">
+            "What kind of person should I become?"
+        </div>
+    </div>
+
+
+<!-- GROUP 1 INFORMATION -->
+
+<section id="group" style="
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 45px;
+    border: 1px solid #ece9e0;
+    border-left: 5px solid #d6ad60;
+">
+
+    <div class="section-number">PROJECT INFORMATION</div>
+
+    <h2 style="margin-bottom: 10px;">GROUP 1</h2>
+
+    <p style="color: #788397;">
+        Philosophy and Ethics | Virtue Ethics
+    </p>
+
+    <h3 style="margin-top: 22px;">Group Members</h3>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        margin-top: 15px;
+    ">
+
+        <div class="example">
+            <strong>01</strong>
+            Tan, Aerous C.
+        </div>
+
+        <div class="example">
+            <strong>02</strong>
+            Tubio, Kian D.
+        </div>
+
+        <div class="example">
+            <strong>03</strong>
+            Enquinto, Bryan G.
+        </div>
+
+        <div class="example">
+            <strong>04</strong>
+            Molina, Rietta Mae A.
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section id="intro">
+
+        <div class="section-number">01 / INTRODUCTION</div>
+        <h2>What is Virtue Ethics?</h2>
+
+        <p>
+            Virtue Ethics is an approach to morality that places primary
+            emphasis on the character of the moral agent. Instead of
+            evaluating an action only by its consequences or by whether
+            it follows a rule, it asks whether the action expresses a
+            good and well-developed character.
+        </p>
+
+        <div class="highlight">
+            <strong>CENTRAL QUESTION:</strong>
+            <h3>What kind of person should I become?</h3>
+            <p>
+                Virtue Ethics teaches us to develop good character
+                and practice moral values in our everyday lives.
+            </p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">⚖️</div>
+                <h3>Good Character</h3>
+                <p>Focuses on developing positive moral qualities.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🌱</div>
+                <h3>Good Habits</h3>
+                <p>Encourages practicing good actions consistently.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>Good Judgment</h3>
+                <p>Teaches people to make wise moral decisions.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ARISTOTLE -->
+
+    <section id="aristotle">
+
+        <div class="section-number">02 / ARISTOTLE</div>
+        <h2>Aristotle and Eudaimonia</h2>
+
+        <p>
+            Aristotle (384–322 BCE) is the central classical philosopher
+            associated with Virtue Ethics. His major ethical work is
+            the <i>Nicomachean Ethics</i>.
+        </p>
+
+        <p>
+            Aristotle argues that human beings act for ends or purposes
+            and that the highest human good is <strong>eudaimonia</strong>.
+        </p>
+
+        <div class="highlight">
+            <h3>What is Eudaimonia?</h3>
+
+            <p>
+                Eudaimonia is often translated as happiness, flourishing,
+                or living well. It does not mean temporary pleasure,
+                amusement, wealth, or the satisfaction of every desire.
+            </p>
+
+            <p>
+                It refers to a complete life of excellent rational
+                activity, shaped by virtue, relationships, and sound
+                judgment.
+            </p>
+        </div>
+
+        <h3>How can a person achieve Eudaimonia?</h3>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🌟</div>
+                <h3>Develop Virtues</h3>
+                <p>Practice honesty, courage, generosity, and justice.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🤝</div>
+                <h3>Build Relationships</h3>
+                <p>Maintain meaningful relationships with others.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🧠</div>
+                <h3>Use Reason</h3>
+                <p>Make decisions through rational thinking and judgment.</p>
+            </div>
+
+        </div>
+
+        <p>
+            A person may possess wealth or status yet fail to flourish
+            if they act dishonestly, unjustly, or without self-control.
+        </p>
+
+    </section>
+
+    <!-- GOLDEN MEAN -->
+
+    <section id="golden">
+
+        <div class="section-number">03 / THE GOLDEN MEAN</div>
+        <h2>The Doctrine of the Golden Mean</h2>
+
+        <p>
+            The Golden Mean explains that moral virtue is often a fitting
+            middle between two vices: one of deficiency and one of excess.
+        </p>
+
+        <p>
+            The mean is not an arithmetic midpoint. It is the appropriate
+            response based on the person, circumstances, purpose, and
+            practical demands of the situation.
+        </p>
+
+        <div class="table-container">
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>DEFICIENCY</th>
+                        <th>VIRTUE / APPROPRIATE MEAN</th>
+                        <th>EXCESS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Cowardice</td>
+                        <td>Courage</td>
+                        <td>Recklessness</td>
+                    </tr>
+
+                    <tr>
+                        <td>Insensitivity</td>
+                        <td>Appropriate Compassion</td>
+                        <td>Overindulgence or Misplaced Pity</td>
+                    </tr>
+
+                    <tr>
+                        <td>Stinginess</td>
+                        <td>Generosity</td>
+                        <td>Extravagance</td>
+                    </tr>
+
+                    <tr>
+                        <td>Lack of Self-Control</td>
+                        <td>Temperance</td>
+                        <td>Excessive or Rigid Denial</td>
+                    </tr>
+
+                    <tr>
+                        <td>Low Confidence</td>
+                        <td>Proper Self-Confidence</td>
+                        <td>Arrogance</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+        <div class="highlight">
+            <h3>Example: Courage</h3>
+
+            <p>
+                Courage is not the absence of fear. A courageous person
+                recognizes danger and responds appropriately for a worthy
+                reason.
+            </p>
+
+            <p>
+                A person who refuses every risk may be cowardly, while
+                someone who ignores danger without judgment may be reckless.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- PRACTICAL WISDOM -->
+
+    <section id="wisdom">
+
+        <div class="section-number">04 / PRACTICAL WISDOM</div>
+        <h2>Phronesis</h2>
+
+        <p>
+            Phronesis means practical wisdom: the capacity to deliberate
+            well about what is good and appropriate in particular
+            circumstances.
+        </p>
+
+        <p>
+            It connects general moral understanding with sound action.
+            A virtuous person needs judgment about timing, manner,
+            context, and competing responsibilities.
+        </p>
+
+        <div class="highlight">
+
+            <h3>Real-Life Example: Honesty</h3>
+
+            <p>
+                Honesty is important, but practical wisdom helps a person
+                communicate a difficult truth clearly and compassionately
+                rather than using honesty as an excuse for cruelty.
+            </p>
+
+            <strong>Remember:</strong>
+            Being honest also means knowing how to communicate the truth
+            respectfully.
+        </div>
+
+    </section>
+
+    <!-- INTELLECTUAL AND MORAL VIRTUES -->
+
+    <section id="virtues">
+
+        <div class="section-number">05 / TYPES OF VIRTUES</div>
+        <h2>Intellectual and Moral Virtues</h2>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>INTELLECTUAL VIRTUES</th>
+                        <th>MORAL VIRTUES</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>
+                            Developed through teaching, learning,
+                            reflection, and experience.
+                        </td>
+
+                        <td>
+                            Developed through habituation and
+                            repeated practice.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Understanding</td>
+                        <td>Courage</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wisdom</td>
+                        <td>Temperance</td>
+                    </tr>
+
+                    <tr>
+                        <td>Knowledge</td>
+                        <td>Generosity</td>
+                    </tr>
+
+                    <tr>
+                        <td>Practical Judgment</td>
+                        <td>Honesty, Patience, and Justice</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <div class="highlight">
+
+            <h3>Aristotle's Teaching</h3>
+
+            <p>
+                Aristotle argues that people become just by doing just
+                actions and become courageous by practicing courageous
+                actions.
+            </p>
+
+            <p>
+                Virtue is not simply a feeling or an isolated good deed;
+                it is a stable disposition to choose well.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- OTHER TRADITIONS -->
+
+    <section id="traditions">
+
+        <div class="section-number">06 / OTHER VIRTUE TRADITIONS</div>
+        <h2>Other Virtue Traditions</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="icon">🏛️</div>
+
+                <h3>Confucius (551–479 BCE)</h3>
+
+                <p>
+                    Confucius emphasized moral cultivation and harmonious
+                    relationships.
+                </p>
+
+                <p><strong>Important Concepts:</strong></p>
+
+                <p>
+                    <b>Ren</b> – Benevolence or humaneness<br>
+                    <b>Li</b> – Proper conduct and social rites<br>
+                    <b>Yi</b> – Righteousness<br>
+                    <b>Xiao</b> – Filial respect
+                </p>
+
+                <p>
+                    His teachings emphasize becoming a morally cultivated
+                    person through learning, relationships, and appropriate
+                    conduct.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon">✝️</div>
+
+                <h3>Thomas Aquinas</h3>
+
+                <p>
+                    Thomas Aquinas integrated Aristotelian thought with
+                    Christian theology.
+                </p>
+
+                <p><strong>Cardinal Virtues:</strong></p>
+
+                <p>
+                    Prudence<br>
+                    Justice<br>
+                    Fortitude<br>
+                    Temperance
+                </p>
+
+                <p><strong>Theological Virtues:</strong></p>
+
+                <p>
+                    Faith<br>
+                    Hope<br>
+                    Charity
+                </p>
+
+                <p>
+                    Prudence is closely related to practical wisdom,
+                    while fortitude is related to courage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <section id="examples">
+
+        <div class="section-number">07 / REAL-LIFE APPLICATIONS</div>
+        <h2>Examples of Virtue Ethics</h2>
+
+        <p>
+            Virtue Ethics can be applied to everyday situations.
+            These examples show how good character influences our actions.
+        </p>
+
+        <div class="example-list">
+
+            <div class="example">
+                <strong>Honesty and Integrity</strong>
+                Returning a lost wallet.
+            </div>
+
+            <div class="example">
+                <strong>Courage and Justice</strong>
+                Speaking up against bullying.
+            </div>
+
+            <div class="example">
+                <strong>Compassion and Generosity</strong>
+                Helping a person in need.
+            </div>
+
+            <div class="example">
+                <strong>Humility and Honesty</strong>
+                Admitting a mistake.
+            </div>
+
+            <div class="example">
+                <strong>Temperance and Self-Control</strong>
+                Controlling anger during conflict.
+            </div>
+
+            <div class="example">
+                <strong>Practical Wisdom</strong>
+                Choosing a responsible response in a complex situation.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STRENGTHS AND LIMITATIONS -->
+
+    <section id="strengths">
+
+        <div class="section-number">08 / EVALUATION</div>
+        <h2>Strengths and Limitations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">✓</div>
+
+                <h3>Strengths</h3>
+
+                <p>
+                    • Encourages long-term character formation.<br><br>
+                    • Promotes integrity and responsible habits.<br><br>
+                    • Develops emotional maturity.<br><br>
+                    • Gives importance to relationships and context.<br><br>
+                    • Encourages people to become good rather than
+                    merely appear compliant.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon">!</div>
+
+                <h3>Limitations</h3>
+
+                <p>
+                    • May not give a precise rule for every dilemma.<br><br>
+                    • People may disagree about which traits are virtues.<br><br>
+                    • The Golden Mean can be difficult to identify.<br><br>
+                    • Good character or intentions do not guarantee
+                    every outcome will be good.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXAM MEMORY -->
+
+    <section id="memory">
+
+        <div class="memory">
+
+            <div class="section-number">09 / REVIEWER</div>
+
+            <h2>Exam Memory</h2>
+
+            <p>
+                Remember these important terms and their connection
+                to Virtue Ethics.
+            </p>
+
+            <div class="memory-words">
+                <span>Aristotle</span>
+                <span>Nicomachean Ethics</span>
+                <span>Eudaimonia</span>
+                <span>Golden Mean</span>
+                <span>Phronesis</span>
+                <span>Moral Character</span>
+            </div>
+
+            <div class="highlight" style="margin-top:30px;">
+
+                <h3>Quick Review</h3>
+
+                <p>
+                    <b>Aristotle:</b> Central philosopher of Virtue Ethics.
+                    <br><br>
+
+                    <b>Nicomachean Ethics:</b> Aristotle's major ethical work.
+                    <br><br>
+
+                    <b>Eudaimonia:</b> Human flourishing or living well.
+                    <br><br>
+
+                    <b>Golden Mean:</b> Appropriate middle between deficiency
+                    and excess.
+                    <br><br>
+
+                    <b>Phronesis:</b> Practical wisdom.
+                    <br><br>
+
+                    <b>Moral Character:</b> The development of good virtues
+                    through practice.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        VIRTUE ETHICS | PHILOSOPHY AND ETHICS<br><br>
+        Learn to think wisely. Practice good values. Build good character.
+    </footer>
+
+</main>
+
+<script>
+
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("open");
+}
+
+// Active navigation link
+
+const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll(".sidebar a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop;
+
+        if (window.scrollY >= sectionTop - 150) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
+
+    });
+
+});
+
+// Close mobile menu after clicking navigation
+
+navLinks.forEach(link => {
+
+    link.addEventListener("click", () => {
+        document.getElementById("sidebar").classList.remove("open");
+    });
+
+});
+
+</script>
+
+</body>
+</html>
